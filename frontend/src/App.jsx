@@ -14,7 +14,7 @@ export default function App() {
 
     useEffect(() => {
         socket.current = connectWS();
-
+ 
         socket.current.on('connect', () => {
             socket.current.on('roomNotice', (userName) => {
                 console.log(`${userName} joined to group!`);
